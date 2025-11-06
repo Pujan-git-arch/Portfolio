@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pujan Subedi - Web Developer & Freelancer</title>
+    <meta name="description" content="Portfolio of Pujan Subedi, a passionate web developer and freelancer from Kathmandu, Nepal. Specializing in crafting modern and responsive web solutions.">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <link rel="stylesheet" href="final.css" />
+</head>
+<body>
+    <div class="preloader">
+        <div class="loader">
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>
+        </div>
+    </div>
+
+    <div class="particles" id="particles-js"></div>
+
+    <div class="floating-tech"></div>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo" data-aos="fade-right">
+                <span class="logo-text">Pujan</span>
+                <span class="logo-dot">.</span>
+            </div>
+
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <button class="btn btn-primary nav-btn" id="hireMeBtn">Hire Me</button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text" data-aos="fade-right">
+                    <h4 class="subtitle">Hello, I'm</h4>
+                    <h1 class="title">Pujan <span class="highlight">Subedi</span></h1>
+                    <h3 class="typing-text">I'm a <span class="typed-text"></span></h3>
+                    <p class="description">Crafting digital experiences that blend creativity with functionality. Based in Kathmandu, Nepal.</p>
+
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" id="resumeBtn">
+                            <i class="fas fa-download"></i> Download CV
+                        </button>
+                        <button class="btn btn-outline" id="contactBtn">
+                            <i class="fas fa-paper-plane"></i> Contact Me
+                        </button>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/Pujan-git-arch" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/pujansubedi/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-image" data-aos="fade-left">
+                    <div class="image-wrapper">
+                        <img src="https://media.licdn.com/dms/image/v2/D4E03AQHhGslviS-9zg/profile-displayphoto-crop_800_800/B4EZoqz.vXIoAI-/0/1761654862696?e=1763596800&v=beta&t=pxJdf81i5K7SLjyQQXvXPtgMiAryGvWkAot82EFeUUs" alt="Pujan Subedi" class="profile-img">
+                        <div class="glow"></div>
+                        <div class="tech-badge html"><i class="fab fa-html5"></i></div>
+                        <div class="tech-badge css"><i class="fab fa-css3-alt"></i></div>
+                        <div class="tech-badge js"><i class="fab fa-js"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-down">
+                <a href="#about" class="scroll-link">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="title">About <span class="highlight">Me</span></h2>
+                <p class="subtitle">Get to know me better</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="image-container">
+                        <img src="https://media.licdn.com/dms/image/v2/D4E03AQHhGslviS-9zg/profile-displayphoto-crop_800_800/B4EZoqz.vXIoAI-/0/1761654862696?e=1763596800&v=beta&t=pxJdf81i5K7SLjyQQXvXPtgMiAryGvWkAot82EFeUUs" alt="Pujan Subedi" class="about-img">
+                        <div class="experience-badge">
+                            <!-- <span class="years">0</span>
+                            <span class="text">Years Experience</span> -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text" data-aos="fade-left">
+                    <h3>Who am I?</h3>
+                    <p>I'm Pujan Subedi, a passionate <strong>web developer</strong> and <strong>freelancer</strong> from Kathmandu, Nepal with expertise in creating modern, responsive websites and web applications.</p>
+
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Name:</span>
+                            <span class="info-value">Pujan Subedi</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value">subedipujan07@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">From:</span>
+                            <span class="info-value">Kathmandu, Nepal</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Phone:</span>
+                            <span class="info-value">+977 9849910109</span>
+                        </div>
+                    </div>
+
+                    <div class="tabs">
+                        <div class="tab-header">
+                            <div class="tab-btn active" data-tab="skills">Skills</div>
+                            <div class="tab-btn" data-tab="education">Education</div>
+                            <div class="tab-btn" data-tab="experience">Experience</div>
+                        </div>
+
+                        <div class="tab-content active" data-tab="skills">
+                            <p>I specialize in <strong>front-end development</strong> with expertise in HTML, CSS, JavaScript, and modern frameworks like React, along with backend basics in PHP and MySQL.</p>
+                            <div class="skills-list">
+                                <span>Web Development</span>
+                                <span>Responsive Design</span>
+                                <span>Frontend</span>
+                                <span>Backend (PHP, MySQL)</span>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" data-tab="education">
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2020 - Present</div>
+                                    <div class="timeline-content">
+                                        <h4>Bachelor in Computer Science</h4>
+                                        <p>Prime College, Tribhuvan University, Nepal</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-content" data-tab="experience">
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2023 - 2024</div>
+                                    <div class="timeline-content">
+                                        <h4>IT Support</h4>
+                                        <p>Karuna Foundation</p>
+                                        <ul>
+                                            <li>Designed and support the tech team while building the website for the karuna foundation.</li>
+                                            <li>Provided tech support through out the time while developed the website. </li>
+                                            <li>Helped improve user interface accessibility and provided support during the deployment process.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="title">My <span class="highlight">Skills</span></h2>
+                <p class="subtitle">Technologies I work with</p>
+            </div>
+
+            <div class="skills-container">
+                <div class="skills-category" data-aos="fade-up">
+                    <h3 class="category-title">Frontend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-html5"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>HTML5</h4>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" data-level="95"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-css3-alt"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>CSS3</h4>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" data-level="90"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-js"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>JavaScript</h4>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" data-level="85"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-react"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>React</h4>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" data-level="80"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="category-title">Backend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-php"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>PHP</h4>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" data-level="75"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>MySQL</h4>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" data-level="80"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="category-title">Tools & Other</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-git-alt"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Git</h4>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" data-level="85"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="title">My <span class="highlight">Projects</span></h2>
+                <p class="subtitle">My recent work</p>
+            </div>
+
+            <div class="projects-filter" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card" data-category="web" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Quickfix Handyman Website">
+                        <div class="project-links">
+                            <a href="#" class="link-btn" title="View Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="link-btn" title="View Code on GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Quickfix - Handyman Website</h3>
+                        <p>A comprehensive website for handyman services, featuring service listings, booking, and user management.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta" data-aos="fade-up">
+                <p>Want to see more projects?</p>
+                <a href="https://github.com/Pujan-git-arch?tab=repositories" target="_blank" class="btn btn-outline">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="title">Get In <span class="highlight">Touch</span></h2>
+                <p class="subtitle">Let's work together</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out to me for any questions or opportunities.</p>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Location</h4>
+                            <p>Tokha-08, Kathmandu, Nepal</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>subedipujan07@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p>+977 9849910109</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/Pujan-git-arch" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/pujansubedi/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com/" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form" data-aos="fade-left">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Your Email</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required>
+                            <label for="subject">Subject</label>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about" data-aos="fade-up">
+                    <div class="logo">
+                        <span class="logo-text">Pujan</span>
+                        <span class="logo-dot">.</span>
+                    </div>
+                    <p>Web Developer & Freelancer creating digital experiences that matter.</p>
+                </div>
+
+                <div class="footer-links" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Tokha-08, Kathmandu, Nepal</li>
+                        <li><i class="fas fa-envelope"></i> subedipujan07@gmail.com</li>
+                        <li><i class="fas fa-phone-alt"></i> +977 9849910109</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom" data-aos="fade-up">
+                <p>&copy; 2025 Pujan Subedi. All Rights Reserved.</p>
+                <div class="back-to-top">
+                    <a href="#home"><i class="fas fa-arrow-up"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <script src="final.js"></script>
+</body>
+</html>
